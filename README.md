@@ -1,2 +1,1 @@
-# minionssa-bwabwa
-ungkapan 
+
